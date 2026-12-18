@@ -36,7 +36,7 @@ docker run --rm -p 8080:8080 average-api
 
 The workflow in `.github/workflows/maven.yml` runs the Maven tests on pushes
 and pull requests to `main`. After tests pass on a push to `main`, it builds
-and publishes `average-api:latest` and a commit-SHA tag to Docker Hub.
+and publishes `firstia:latest` and a commit-SHA tag to Docker Hub.
 
 Add these repository secrets in GitHub under **Settings → Secrets and variables
 → Actions**:

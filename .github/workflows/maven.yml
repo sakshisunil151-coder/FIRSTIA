@@ -47,5 +47,5 @@ jobs:
           file: ./Dockerfile
           push: true
           tags: |
-            ${{ secrets.DOCKERHUB_USERNAME }}/average-api:latest
-            ${{ secrets.DOCKERHUB_USERNAME }}/average-api:${{ github.sha }}
+            ${{ secrets.DOCKERHUB_USERNAME }}/firstia:latest
+            ${{ secrets.DOCKERHUB_USERNAME }}/firstia:${{ github.sha }}
