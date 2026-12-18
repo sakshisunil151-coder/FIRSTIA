@@ -8,5 +8,6 @@ public class AverageApiApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(AverageApiApplication.class, args);
+        
     }
 }
